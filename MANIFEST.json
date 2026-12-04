@@ -1,0 +1,27 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "lve9",
+ "files": {
+  "LVE9_PREREGISTRATION.json": "a403fb535d8e9ab36acb8154a5208a6ef332b800bba73a335036217dc695087d",
+  "LVE9_TAMPER_RESULTS.json": "be8d1a4d76ced2b7b14ab2604332e751b6787293f2002c80a83a2df0fe287fd0",
+  "LVE9_VERIFICATION_RESULTS.json": "c6a620daa168159e818114c10393a7e4ddcab7f8ff6341cf4c79b819d74c3c69",
+  "LVE9_ENGINE_FREEZE.json": "8a39b9e00e194405d8fab049ee5b0866ab539c1674e88a7bc64c21e5f77ce28f",
+  "LVE9_POSTSEAL_DEVIATIONS.json": "55bfad497a736fc5084c99b297fe37a773eece22e99e4d1b82a1e0a3a8c8aaa6",
+  "SALTS.commitment.json": "94c358dafd92a1bd13664089f6bc3c8d14cfca4cf84bfa1e6cbd7601b421cf54",
+  "SALTS.revealed.json": "e4a0dd3562ae2b7574fac18d3fe690fd4cc57205299637f4d79ce44037933425",
+  "LVE9_RUN_REPORT.json": "1a2b96b519bc718c844ce58d685e6ec79a8690a788e19728ae8743ddd188fa75",
+  "SALTS.private.json": "af8cc15242f00c8f936ca77e714278d88572d3a3cb3a5798df458bfe931a584a",
+  "bundle/LVE9_PREREGISTRATION.json": "a403fb535d8e9ab36acb8154a5208a6ef332b800bba73a335036217dc695087d",
+  "bundle/LVE9_TAMPER_RESULTS.json": "be8d1a4d76ced2b7b14ab2604332e751b6787293f2002c80a83a2df0fe287fd0",
+  "bundle/LVE9_VERIFICATION_RESULTS.json": "c6a620daa168159e818114c10393a7e4ddcab7f8ff6341cf4c79b819d74c3c69",
+  "bundle/LVE9_ENGINE_FREEZE.json": "8a39b9e00e194405d8fab049ee5b0866ab539c1674e88a7bc64c21e5f77ce28f",
+  "bundle/verify_lve9_offline.py": "35d2a4bffb0f9a49b750c53cb22edf0cfd264a8effc033861c4d50ae2cb28953",
+  "bundle/SALTS.commitment.json": "94c358dafd92a1bd13664089f6bc3c8d14cfca4cf84bfa1e6cbd7601b421cf54",
+  "bundle/MANIFEST.json": "87476e21bbc81f58ab8728223c34db1e80b2e0e771964adb3bc356a15ce2ec19",
+  "bundle/SALTS.revealed.json": "e4a0dd3562ae2b7574fac18d3fe690fd4cc57205299637f4d79ce44037933425",
+  "bundle/LVE9_RUN_REPORT.json": "1a2b96b519bc718c844ce58d685e6ec79a8690a788e19728ae8743ddd188fa75",
+  "bundle/MERKLE_ROOT.txt": "a4ed16ef6a948211c5f398a58fc9b4f3ffb1c18a45fdef7484a1e03d365e1c0e",
+  "v1/LVE9_RUN_REPORT.v1.json": "28463ccb4e0b1599e7bf4d80bcce475765c6fd3754664a52f9b4d5e6c2a79348"
+ },
+ "count": 20
+}

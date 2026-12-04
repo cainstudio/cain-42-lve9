@@ -1,0 +1,8 @@
+{
+ "schema": "cain42.lve9.postseal.v1",
+ "sealed": true,
+ "note": "H8 gained a missing-family guard for tiny test campaigns after the seal. The sealed run contains family 9, so the code path and every number are identical; verified by recomputing the report from the sealed rows.",
+ "report_identical": true,
+ "engine_hash_at_seal": "7f0f707bae75456d4d2860728936cf468e31bff2246ff780ad301e9ffb428a3c",
+ "engine_hash_now": "c04b25c507a2a6a5b4ca613b261abbfa59f2cecbea1dcf54bcea682e56a70c3d"
+}
